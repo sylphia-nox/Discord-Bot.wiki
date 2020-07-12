@@ -30,6 +30,7 @@ CREATE TABLE raid_plan (
   back_one varchar(45) DEFAULT NULL,
   back_two varchar(45) DEFAULT NULL,
   message_id varchar(45) DEFAULT NULL,
+  notify_message_id varchar(45) DEFAULT NULL,
   PRIMARY KEY (idRaids)
 ) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 ```
