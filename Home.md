@@ -4,6 +4,7 @@ Server admins: after adding sundance, make sure to use ~setup_raid_posts to setu
 
 ### Bot commands
 [User Commands](https://github.com/michaelScarfi/Discord-Bot/wiki/User-Commands)<br>
-[Admin Commands](https://github.com/michaelScarfi/Discord-Bot/wiki/Admin-Commands)
+[Admin Commands](https://github.com/michaelScarfi/Discord-Bot/wiki/Admin-Commands)<br>
+[Destiny Commands](https://github.com/michaelScarfi/Discord-Bot/wiki/Destiny-Commands)<br>
 
 
